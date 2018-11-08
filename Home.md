@@ -1,0 +1,3 @@
+Welcome to the chimera wiki!
+Indiana University and The University of Michigan have overlapping research data repository needs. The University of Michigan has a research data repository in production, Deep Blue Data. The codebase for Deep Blue Data is using Hyrax 2 as the base gem ( https://github.com/mlibrary/deepblue/ ). Members from Indiana and Michigan met on 11/29/17 to discuss the potential for collaborating on future development. Recently, Michigan came up with the list of features Deep Blue Data is missing and are of high interest to Michigan’s Research Data Services group. Indiana University has also shared their list of features for possible collaboration. The overlap of the two lists can be used as the starting backlog for the collaborative sprints.
+
